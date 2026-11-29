@@ -66,6 +66,9 @@
 .titre em{font-style:italic;color:var(--or)}
 .sous-titre{font-size:17px;font-weight:300;color:rgba(250,250,248,0.55);line-height:1.8;max-width:540px}
 .galerie{padding:80px 56px;background:var(--blanc)}
+.galerie-sous{margin-bottom:48px;max-width:1200px}
+.galerie-sous:last-child{margin-bottom:0}
+.galerie-sous-titre{font-family:'DM Serif Display',serif;font-size:22px;color:var(--noir);margin-bottom:20px}
 .galerie-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1200px}
 .photo-card{overflow:hidden;border-radius:20px;background:var(--gris-fonce);box-shadow:0 2px 16px rgba(0,0,0,0.06);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
 .photo-card:hover{transform:translateY(-6px);box-shadow:0 28px 48px rgba(0,0,0,0.14)}
@@ -133,40 +136,49 @@ footer{background:var(--noir);padding:32px 56px;display:flex;align-items:center;
   <p class="sous-titre">Échafaudages modulaires, tubes et raccords, étais réglables, platines et tous accessoires métalliques pour vos chantiers de construction.</p>
 </section>
 <section class="galerie">
-  <div class="galerie-grid">
-    <div class="photo-card reveal">
-      <img src="images/platines-de-fixation-galvanisees.webp" width="971" height="1200" loading="lazy" alt="Platines de fixation galvanisées">
-      <div class="photo-caption">
-        <div class="photo-caption-titre">Platines de fixation galvanisées</div>
-        <div class="photo-caption-sous">Connecteurs à emboîtement — acier galvanisé à chaud</div>
+  <div class="galerie-sous">
+    <h2 class="galerie-sous-titre">Échafaudages modulaires et accessoires</h2>
+    <div class="galerie-grid">
+      <div class="photo-card reveal reveal-d1">
+        <img src="images/accessoires-d-echafaudage.webp" width="1024" height="768" loading="lazy" alt="Accessoires d'échafaudage">
+        <div class="photo-caption">
+          <div class="photo-caption-titre">Accessoires d'échafaudage</div>
+          <div class="photo-caption-sous">Étais et raccords pour structures provisoires</div>
+        </div>
+      </div>
+      <div class="photo-card reveal reveal-d1">
+        <img src="images/equipements-emballes-stock.webp" width="768" height="1024" loading="lazy" alt="Équipements emballés stock">
+        <div class="photo-caption">
+          <div class="photo-caption-titre">Équipements emballés stock</div>
+          <div class="photo-caption-sous">Palettes d'échafaudages prêtes à livrer</div>
+        </div>
       </div>
     </div>
-    <div class="photo-card reveal reveal-d1">
-      <img src="images/accessoires-d-echafaudage.webp" width="1024" height="768" loading="lazy" alt="Accessoires d'échafaudage">
-      <div class="photo-caption">
-        <div class="photo-caption-titre">Accessoires d'échafaudage</div>
-        <div class="photo-caption-sous">Étais et raccords pour structures provisoires</div>
+  </div>
+
+  <div class="galerie-sous">
+    <h2 class="galerie-sous-titre">Platines et pièces de connexion galvanisées</h2>
+    <div class="galerie-grid">
+      <div class="photo-card reveal">
+        <img src="images/platines-de-fixation-galvanisees.webp" width="971" height="1200" loading="lazy" alt="Platines de fixation galvanisées">
+        <div class="photo-caption">
+          <div class="photo-caption-titre">Platines de fixation galvanisées</div>
+          <div class="photo-caption-sous">Connecteurs à emboîtement — acier galvanisé à chaud</div>
+        </div>
       </div>
-    </div>
-    <div class="photo-card reveal reveal-d2">
-      <img src="images/accessoires-galvanises.webp" width="900" height="1200" loading="lazy" alt="Accessoires galvanisés">
-      <div class="photo-caption">
-        <div class="photo-caption-titre">Accessoires galvanisés</div>
-        <div class="photo-caption-sous">Platines percées — toutes dimensions sur mesure</div>
+      <div class="photo-card reveal reveal-d2">
+        <img src="images/accessoires-galvanises.webp" width="900" height="1200" loading="lazy" alt="Accessoires galvanisés">
+        <div class="photo-caption">
+          <div class="photo-caption-titre">Accessoires galvanisés</div>
+          <div class="photo-caption-sous">Platines percées — toutes dimensions sur mesure</div>
+        </div>
       </div>
-    </div>
-    <div class="photo-card reveal">
-      <img src="images/pieces-de-connexion-btp.webp" width="1024" height="768" loading="lazy" alt="Pièces de connexion BTP">
-      <div class="photo-caption">
-        <div class="photo-caption-titre">Pièces de connexion BTP</div>
-        <div class="photo-caption-sous">Connecteurs galvanisés pour échafaudages modulaires</div>
-      </div>
-    </div>
-    <div class="photo-card reveal reveal-d1">
-      <img src="images/equipements-emballes-stock.webp" width="768" height="1024" loading="lazy" alt="Équipements emballés stock">
-      <div class="photo-caption">
-        <div class="photo-caption-titre">Équipements emballés stock</div>
-        <div class="photo-caption-sous">Palettes d'échafaudages prêtes à livrer</div>
+      <div class="photo-card reveal">
+        <img src="images/pieces-de-connexion-btp.webp" width="1024" height="768" loading="lazy" alt="Pièces de connexion BTP">
+        <div class="photo-caption">
+          <div class="photo-caption-titre">Pièces de connexion BTP</div>
+          <div class="photo-caption-sous">Connecteurs galvanisés pour échafaudages modulaires</div>
+        </div>
       </div>
     </div>
   </div>

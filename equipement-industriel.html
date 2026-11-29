@@ -66,6 +66,9 @@
 .titre em{font-style:italic;color:var(--or)}
 .sous-titre{font-size:17px;font-weight:300;color:rgba(250,250,248,0.55);line-height:1.8;max-width:540px}
 .galerie{padding:80px 56px;background:var(--blanc)}
+.galerie-sous{margin-bottom:48px;max-width:1100px}
+.galerie-sous:last-child{margin-bottom:0}
+.galerie-sous-titre{font-family:'DM Serif Display',serif;font-size:22px;color:var(--noir);margin-bottom:20px}
 .galerie-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:1100px}
 .photo-card{position:relative;overflow:hidden;border-radius:20px;cursor:pointer;background:var(--gris-fonce);box-shadow:0 2px 16px rgba(0,0,0,0.06);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
 .photo-card:hover{transform:translateY(-6px);box-shadow:0 28px 48px rgba(0,0,0,0.14)}
@@ -135,24 +138,30 @@ footer{background:var(--noir);padding:32px 56px;display:flex;align-items:center;
 </section>
 
 <section class="galerie">
-  <div class="galerie-grid">
-
-    <div class="photo-card reveal">
-      <img src="images/equipement-industriel-table-rouleaux.webp" width="1000" height="500" loading="lazy" alt="Table convoyeur à rouleaux sur mesure">
-      <div class="photo-caption">
-        <div class="photo-caption-titre">Table convoyeur à rouleaux</div>
-        <div class="photo-caption-sous">Structure acier peint sur roulettes — fabrication sur mesure pour ligne de production</div>
+  <div class="galerie-sous">
+    <h2 class="galerie-sous-titre">Convoyeurs et tables à rouleaux sur mesure</h2>
+    <div class="galerie-grid">
+      <div class="photo-card reveal">
+        <img src="images/equipement-industriel-table-rouleaux.webp" width="1000" height="500" loading="lazy" alt="Table convoyeur à rouleaux sur mesure">
+        <div class="photo-caption">
+          <div class="photo-caption-titre">Table convoyeur à rouleaux</div>
+          <div class="photo-caption-sous">Structure acier peint sur roulettes — fabrication sur mesure pour ligne de production</div>
+        </div>
       </div>
     </div>
+  </div>
 
-    <div class="photo-card reveal reveal-d1">
-      <img src="images/equipement-industriel-chassis-acier.webp" width="1000" height="750" loading="lazy" alt="Châssis métallique en cours d'assemblage">
-      <div class="photo-caption">
-        <div class="photo-caption-titre">Châssis et structures d'atelier</div>
-        <div class="photo-caption-sous">Assemblage acier soudé — fabrication selon plans et cahier des charges</div>
+  <div class="galerie-sous">
+    <h2 class="galerie-sous-titre">Châssis et structures d'atelier soudées</h2>
+    <div class="galerie-grid">
+      <div class="photo-card reveal">
+        <img src="images/equipement-industriel-chassis-acier.webp" width="1000" height="750" loading="lazy" alt="Châssis métallique en cours d'assemblage">
+        <div class="photo-caption">
+          <div class="photo-caption-titre">Châssis et structures d'atelier</div>
+          <div class="photo-caption-sous">Assemblage acier soudé — fabrication selon plans et cahier des charges</div>
+        </div>
       </div>
     </div>
-
   </div>
 </section>
 
