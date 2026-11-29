@@ -38,7 +38,7 @@ C'est le levier le plus fort pour une entreprise B2B locale (négoce de matérie
 
 1. Créer/revendiquer la fiche sur https://business.google.com avec l'adresse exacte (86 Rue Voltaire, 93100 Montreuil)
 2. Catégorie principale : "Fournisseur de matériel de construction" ou "Fabricant de structures métalliques" (choisir la plus proche)
-3. Renseigner : téléphone (+33683201541), horaires (lun-ven 8h-18h, cohérent avec le JSON-LD du site), site web, description de l'activité
+3. Renseigner : téléphone (+33744756408), horaires (lun-ven 8h-18h, cohérent avec le JSON-LD du site), site web, description de l'activité
 4. Ajouter 10-15 photos réelles (réalisations, atelier, produits — réutiliser celles du dossier `/photos` et `/images` du site)
 5. Activer les messages et les questions/réponses
 6. Publier une première "post" (nouveauté/réalisation)
