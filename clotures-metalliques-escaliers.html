@@ -30,6 +30,29 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/common.css">
 <script src="assets/js/main.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "Fabrication et pose de clôtures métalliques et escaliers sur mesure",
+  "name": "Clôtures métalliques & Escaliers — Metal Pro FR",
+  "provider": {"@type": "LocalBusiness", "name": "Metal Pro FR"},
+  "areaServed": "FR",
+  "description": "Clôtures métalliques, portails et escaliers en acier sur mesure pour sites industriels, entrepôts, chantiers et bâtiments. Fabrication et pose partout en France."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"Proposez-vous la pose en plus de la fabrication ?","acceptedAnswer":{"@type":"Answer","text":"Oui, nous assurons la fabrication et la pose sur site de nos clôtures, portails et escaliers métalliques, partout en France."}},
+    {"@type":"Question","name":"Les escaliers et garde-corps respectent-ils les normes de sécurité en vigueur ?","acceptedAnswer":{"@type":"Answer","text":"Oui, nos structures sont conçues dans le respect des normes de sécurité applicables aux accès et garde-corps pour sites industriels et bâtiments professionnels."}},
+    {"@type":"Question","name":"Peut-on commander un portail motorisé ?","acceptedAnswer":{"@type":"Answer","text":"Oui, nos portails coulissants peuvent être équipés d'une motorisation. Précisez votre besoin lors de la demande de devis."}},
+    {"@type":"Question","name":"Quel délai entre la demande de devis et l'installation ?","acceptedAnswer":{"@type":"Answer","text":"En moyenne 2 à 5 semaines selon la complexité du projet et le volume de fabrication nécessaire."}}
+  ]
+}
+</script>
 <style>
 .hero{padding:120px 56px 60px;position:relative;overflow:hidden;
   background:
@@ -72,6 +95,25 @@ footer{background:var(--noir);padding:32px 56px;display:flex;align-items:center;
   .devis-band{flex-direction:column;text-align:center;padding:48px 24px}
   footer{flex-direction:column;text-align:center;padding:32px 24px}
 }
+.infos{padding:72px 56px;background:var(--gris-clair)}
+.infos-inner{max-width:760px}
+.infos h2{font-family:'DM Serif Display',serif;font-size:clamp(28px,3.5vw,38px);line-height:1.2;color:var(--noir);margin-bottom:20px}
+.infos p{font-size:16px;line-height:1.8;color:var(--texte-muted);font-weight:300;margin-bottom:16px}
+.infos a{color:var(--or-dark);text-decoration:underline;font-weight:500}
+.infos a:hover{color:var(--or)}
+.faq{padding:72px 56px;background:var(--blanc)}
+.faq-inner{max-width:760px}
+.faq h2{font-family:'DM Serif Display',serif;font-size:clamp(28px,3.5vw,38px);line-height:1.2;color:var(--noir);margin-bottom:28px}
+.faq details{border-bottom:1px solid rgba(0,0,0,0.08);padding:18px 0}
+.faq summary{font-family:'DM Sans',sans-serif;font-weight:500;font-size:16px;color:var(--noir);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';color:var(--or);font-size:22px;flex-shrink:0}
+.faq details[open] summary::after{content:'−'}
+.faq details p{font-size:15px;line-height:1.75;color:var(--texte-muted);font-weight:300;margin-top:12px;padding-right:32px}
+@media (max-width: 900px){
+  .infos{padding:48px 24px}
+  .faq{padding:48px 24px}
+}
 </style>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iOCIgZmlsbD0iIzFjMWUxYyIvPgogIDxyZWN0IHg9IjAiIHk9IjU2IiB3aWR0aD0iNjQiIGhlaWdodD0iNCIgcng9IjAiIGZpbGw9IiNjOGE0NWEiLz4KICA8dGV4dCB4PSIzMiIgeT0iNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjM4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYzhhNDVhIj5NPC90ZXh0Pgo8L3N2Zz4=">
 </head>
@@ -111,6 +153,37 @@ footer{background:var(--noir);padding:32px 56px;display:flex;align-items:center;
       </div>
     </div>
 
+  </div>
+</section>
+
+<section class="infos">
+  <div class="infos-inner reveal">
+    <h2>Clôtures, portails et escaliers métalliques sur mesure</h2>
+    <p>Nous fabriquons et posons des clôtures rigides, portails coulissants et escaliers en acier sur mesure pour sites industriels, entrepôts, chantiers et bâtiments tertiaires. Chaque projet est étudié selon la configuration du terrain ou du bâtiment.</p>
+    <p>Le délai entre devis et pose varie généralement de 2 à 5 semaines selon la complexité du projet. Les garde-corps et escaliers sont conçus dans le respect des normes de sécurité applicables aux structures d'accès et de protection en hauteur. Finition standard : acier thermolaqué, résistant aux intempéries.</p>
+    <p>Pour un équipement métallique complémentaire (châssis, convoyeur ou structure d'atelier), consultez notre page <a href="equipement-industriel.html">équipement industriel</a>.</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="faq-inner reveal">
+    <h2>Questions fréquentes</h2>
+    <details>
+      <summary>Proposez-vous la pose en plus de la fabrication ?</summary>
+      <p>Oui, nous assurons la fabrication et la pose sur site de nos clôtures, portails et escaliers métalliques, partout en France.</p>
+    </details>
+    <details>
+      <summary>Les escaliers et garde-corps respectent-ils les normes de sécurité en vigueur ?</summary>
+      <p>Oui, nos structures sont conçues dans le respect des normes de sécurité applicables aux accès et garde-corps pour sites industriels et bâtiments professionnels.</p>
+    </details>
+    <details>
+      <summary>Peut-on commander un portail motorisé ?</summary>
+      <p>Oui, nos portails coulissants peuvent être équipés d'une motorisation. Précisez votre besoin lors de la demande de devis.</p>
+    </details>
+    <details>
+      <summary>Quel délai entre la demande de devis et l'installation ?</summary>
+      <p>En moyenne 2 à 5 semaines selon la complexité du projet et le volume de fabrication nécessaire.</p>
+    </details>
   </div>
 </section>
 

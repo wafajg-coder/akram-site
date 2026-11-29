@@ -30,6 +30,29 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/common.css">
 <script src="assets/js/main.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "Fabrication de structures métalliques sur mesure",
+  "name": "Structures sur mesure — Metal Pro FR",
+  "provider": {"@type": "LocalBusiness", "name": "Metal Pro FR"},
+  "areaServed": "FR",
+  "description": "Fabrication de structures et pièces métalliques sur plans : profilés, tubes, tôles, finitions laquées, livraison sur site partout en France."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"Quel est le délai de fabrication d'une structure métallique sur mesure ?","acceptedAnswer":{"@type":"Answer","text":"Comptez généralement 3 à 6 semaines entre la validation du plan et la livraison, selon la complexité du projet et le volume de la commande."}},
+    {"@type":"Question","name":"Travaillez-vous uniquement à partir de plans déjà réalisés ?","acceptedAnswer":{"@type":"Answer","text":"Nous travaillons à partir de vos plans et cahiers des charges. Si vous n'avez pas encore de plan technique, nous pouvons vous accompagner dans la définition du besoin avant fabrication."}},
+    {"@type":"Question","name":"Quelles finitions proposez-vous pour les structures métalliques ?","acceptedAnswer":{"@type":"Answer","text":"Laquage poudre époxy dans toutes les teintes RAL, peinture classique ou galvanisation à chaud pour les structures destinées à un usage extérieur ou industriel."}},
+    {"@type":"Question","name":"Livrez-vous et posez-vous la structure sur site ?","acceptedAnswer":{"@type":"Answer","text":"Oui, nous organisons la livraison partout en France et pouvons assurer la pose sur site selon le type de structure et votre localisation."}}
+  ]
+}
+</script>
 <style>
 .hero{padding:120px 56px 60px;position:relative;overflow:hidden;
   background:
@@ -71,6 +94,25 @@ footer{background:var(--noir);padding:32px 56px;display:flex;align-items:center;
   .photo-card img{height:320px}
   .devis-band{flex-direction:column;text-align:center;padding:48px 24px}
   footer{flex-direction:column;text-align:center;padding:32px 24px}
+}
+.infos{padding:72px 56px;background:var(--gris-clair)}
+.infos-inner{max-width:760px}
+.infos h2{font-family:'DM Serif Display',serif;font-size:clamp(28px,3.5vw,38px);line-height:1.2;color:var(--noir);margin-bottom:20px}
+.infos p{font-size:16px;line-height:1.8;color:var(--texte-muted);font-weight:300;margin-bottom:16px}
+.infos a{color:var(--or-dark);text-decoration:underline;font-weight:500}
+.infos a:hover{color:var(--or)}
+.faq{padding:72px 56px;background:var(--blanc)}
+.faq-inner{max-width:760px}
+.faq h2{font-family:'DM Serif Display',serif;font-size:clamp(28px,3.5vw,38px);line-height:1.2;color:var(--noir);margin-bottom:28px}
+.faq details{border-bottom:1px solid rgba(0,0,0,0.08);padding:18px 0}
+.faq summary{font-family:'DM Sans',sans-serif;font-weight:500;font-size:16px;color:var(--noir);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';color:var(--or);font-size:22px;flex-shrink:0}
+.faq details[open] summary::after{content:'−'}
+.faq details p{font-size:15px;line-height:1.75;color:var(--texte-muted);font-weight:300;margin-top:12px;padding-right:32px}
+@media (max-width: 900px){
+  .infos{padding:48px 24px}
+  .faq{padding:48px 24px}
 }
 </style>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iOCIgZmlsbD0iIzFjMWUxYyIvPgogIDxyZWN0IHg9IjAiIHk9IjU2IiB3aWR0aD0iNjQiIGhlaWdodD0iNCIgcng9IjAiIGZpbGw9IiNjOGE0NWEiLz4KICA8dGV4dCB4PSIzMiIgeT0iNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjM4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYzhhNDVhIj5NPC90ZXh0Pgo8L3N2Zz4=">
@@ -127,6 +169,37 @@ footer{background:var(--noir);padding:32px 56px;display:flex;align-items:center;
       </div>
     </div>
 
+  </div>
+</section>
+
+<section class="infos">
+  <div class="infos-inner reveal">
+    <h2>Fabrication de structures métalliques sur mesure : notre process</h2>
+    <p>Nous fabriquons des structures et pièces métalliques à partir de vos plans et cahiers des charges : profilés, tubes, tôles, cadres et habillages décoratifs. Chaque pièce est conçue en atelier puis contrôlée avant expédition.</p>
+    <p>Le délai de fabrication varie généralement de 3 à 6 semaines selon la complexité et le volume de la commande, de l'étude technique à la livraison. Nous proposons plusieurs types de finitions : laquage poudre époxy (toutes couleurs RAL), peinture et galvanisation, selon l'usage prévu (intérieur, extérieur, environnement industriel).</p>
+    <p>Besoin d'un escalier métallique ou d'une clôture sur mesure ? Retrouvez nos réalisations sur la page <a href="clotures-metalliques-escaliers.html">clôtures métalliques et escaliers</a>.</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="faq-inner reveal">
+    <h2>Questions fréquentes</h2>
+    <details>
+      <summary>Quel est le délai de fabrication d'une structure métallique sur mesure ?</summary>
+      <p>Comptez généralement 3 à 6 semaines entre la validation du plan et la livraison, selon la complexité du projet et le volume de la commande.</p>
+    </details>
+    <details>
+      <summary>Travaillez-vous uniquement à partir de plans déjà réalisés ?</summary>
+      <p>Nous travaillons à partir de vos plans et cahiers des charges. Si vous n'avez pas encore de plan technique, nous pouvons vous accompagner dans la définition du besoin avant fabrication.</p>
+    </details>
+    <details>
+      <summary>Quelles finitions proposez-vous pour les structures métalliques ?</summary>
+      <p>Laquage poudre époxy dans toutes les teintes RAL, peinture classique ou galvanisation à chaud pour les structures destinées à un usage extérieur ou industriel.</p>
+    </details>
+    <details>
+      <summary>Livrez-vous et posez-vous la structure sur site ?</summary>
+      <p>Oui, nous organisons la livraison partout en France et pouvons assurer la pose sur site selon le type de structure et votre localisation.</p>
+    </details>
   </div>
 </section>
 

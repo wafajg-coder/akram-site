@@ -30,6 +30,29 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/common.css">
 <script src="assets/js/main.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "Négoce de matériel BTP",
+  "name": "Matériel BTP — Metal Pro FR",
+  "provider": {"@type": "LocalBusiness", "name": "Metal Pro FR"},
+  "areaServed": "FR",
+  "description": "Échafaudages modulaires, tubes et raccords, étais réglables et accessoires métalliques galvanisés pour chantiers BTP, importés directement d'usine."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"Quel est le délai de livraison pour une commande de matériel BTP ?","acceptedAnswer":{"@type":"Answer","text":"En général entre 3 et 10 jours ouvrés selon la quantité et la zone de livraison. Pour les commandes urgentes, contactez-nous directement pour vérifier la disponibilité en stock."}},
+    {"@type":"Question","name":"Proposez-vous la location de matériel BTP ou uniquement la vente ?","acceptedAnswer":{"@type":"Answer","text":"Nous sommes spécialisés dans la vente de matériel neuf, importé directement d'usine. Contactez-nous pour vérifier si une solution de location ponctuelle peut être envisagée selon le produit."}},
+    {"@type":"Question","name":"Vos équipements respectent-ils les normes de sécurité chantier en vigueur ?","acceptedAnswer":{"@type":"Answer","text":"Oui, nos échafaudages, étais et accessoires sont conçus pour répondre aux exigences de sécurité applicables aux structures provisoires de chantier en France."}},
+    {"@type":"Question","name":"Livrez-vous directement sur chantier ?","acceptedAnswer":{"@type":"Answer","text":"Oui, nous livrons partout en France, directement sur chantier ou dans votre dépôt, selon votre préférence indiquée au moment du devis."}}
+  ]
+}
+</script>
 <style>
 .hero{padding:120px 56px 60px;position:relative;overflow:hidden;
   background:
@@ -73,6 +96,25 @@ footer{background:var(--noir);padding:32px 56px;display:flex;align-items:center;
 }
 @media (max-width: 600px){
   .galerie-grid{grid-template-columns:1fr}
+}
+.infos{padding:72px 56px;background:var(--gris-clair)}
+.infos-inner{max-width:760px}
+.infos h2{font-family:'DM Serif Display',serif;font-size:clamp(28px,3.5vw,38px);line-height:1.2;color:var(--noir);margin-bottom:20px}
+.infos p{font-size:16px;line-height:1.8;color:var(--texte-muted);font-weight:300;margin-bottom:16px}
+.infos a{color:var(--or-dark);text-decoration:underline;font-weight:500}
+.infos a:hover{color:var(--or)}
+.faq{padding:72px 56px;background:var(--blanc)}
+.faq-inner{max-width:760px}
+.faq h2{font-family:'DM Serif Display',serif;font-size:clamp(28px,3.5vw,38px);line-height:1.2;color:var(--noir);margin-bottom:28px}
+.faq details{border-bottom:1px solid rgba(0,0,0,0.08);padding:18px 0}
+.faq summary{font-family:'DM Sans',sans-serif;font-weight:500;font-size:16px;color:var(--noir);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';color:var(--or);font-size:22px;flex-shrink:0}
+.faq details[open] summary::after{content:'−'}
+.faq details p{font-size:15px;line-height:1.75;color:var(--texte-muted);font-weight:300;margin-top:12px;padding-right:32px}
+@media (max-width: 900px){
+  .infos{padding:48px 24px}
+  .faq{padding:48px 24px}
 }
 </style>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iOCIgZmlsbD0iIzFjMWUxYyIvPgogIDxyZWN0IHg9IjAiIHk9IjU2IiB3aWR0aD0iNjQiIGhlaWdodD0iNCIgcng9IjAiIGZpbGw9IiNjOGE0NWEiLz4KICA8dGV4dCB4PSIzMiIgeT0iNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjM4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjYzhhNDVhIj5NPC90ZXh0Pgo8L3N2Zz4=">
@@ -127,6 +169,35 @@ footer{background:var(--noir);padding:32px 56px;display:flex;align-items:center;
         <div class="photo-caption-sous">Palettes d'échafaudages prêtes à livrer</div>
       </div>
     </div>
+  </div>
+</section>
+<section class="infos">
+  <div class="infos-inner reveal">
+    <h2>Négoce de matériel BTP : ce qu'il faut savoir</h2>
+    <p>Metal Pro FR importe et distribue directement depuis l'usine des échafaudages modulaires, tubes et raccords, étais réglables et platines de fixation galvanisées pour les professionnels du BTP. Nos équipements sont conçus pour résister aux conditions de chantier et répondre aux exigences de sécurité propres aux structures provisoires.</p>
+    <p>Le délai moyen entre la demande de devis et la livraison varie généralement de 3 à 10 jours ouvrés selon la quantité commandée et votre zone géographique ; nous livrons sur toute la France métropolitaine, directement sur chantier ou en dépôt. Chaque demande fait l'objet d'un devis détaillé sous 24 à 48h.</p>
+    <p>Pour un projet nécessitant des pièces non standard, fabriquées selon vos plans, consultez notre page <a href="structures-sur-mesure.html">structures métalliques sur mesure</a>.</p>
+  </div>
+</section>
+<section class="faq">
+  <div class="faq-inner reveal">
+    <h2>Questions fréquentes</h2>
+    <details>
+      <summary>Quel est le délai de livraison pour une commande de matériel BTP ?</summary>
+      <p>En général entre 3 et 10 jours ouvrés selon la quantité et la zone de livraison. Pour les commandes urgentes, contactez-nous directement pour vérifier la disponibilité en stock.</p>
+    </details>
+    <details>
+      <summary>Proposez-vous la location de matériel BTP ou uniquement la vente ?</summary>
+      <p>Nous sommes spécialisés dans la vente de matériel neuf, importé directement d'usine. Contactez-nous pour vérifier si une solution de location ponctuelle peut être envisagée selon le produit.</p>
+    </details>
+    <details>
+      <summary>Vos équipements respectent-ils les normes de sécurité chantier en vigueur ?</summary>
+      <p>Oui, nos échafaudages, étais et accessoires sont conçus pour répondre aux exigences de sécurité applicables aux structures provisoires de chantier en France.</p>
+    </details>
+    <details>
+      <summary>Livrez-vous directement sur chantier ?</summary>
+      <p>Oui, nous livrons partout en France, directement sur chantier ou dans votre dépôt, selon votre préférence indiquée au moment du devis.</p>
+    </details>
   </div>
 </section>
 <div class="devis-band">
